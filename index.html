@@ -1,0 +1,236 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Kirant Hotel | Nuwakot, Nepal</title>
+  <link rel="icon" href="https://kirant.webxnepal.com/yellowIcon.png">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Marcellus&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="style.css">
+</head>
+<body class="loading">
+
+  <!-- Preloader -->
+  <div id="preloader">
+    <img src="https://kirant.webxnepal.com/images/key-hole-1.webp" alt="Keyhole" class="keyhole">
+    <span id="counter">0%</span>
+  </div>
+
+  <!-- Header -->
+  <header class="header">
+    <button id="music-btn" class="icon-btn" aria-label="Play music">
+      <img id="music-icon" src="https://kirant.webxnepal.com/icons/mute.png" alt="">
+    </button>
+
+    <a href="#top" class="logo">
+      <img src="https://kirant.webxnepal.com/yellowIcon.png" alt="Kirant logo">
+    </a>
+
+    <button id="menu-btn" class="icon-btn menu-btn" aria-label="Open menu">
+      <span></span><span></span><span></span>
+    </button>
+
+    <audio id="bgm" src="https://kirant.webxnepal.com/audios/bgm.mp3" loop></audio>
+  </header>
+
+  <!-- Menu -->
+  <nav id="menu" class="menu">
+    <div class="plan">
+      <a href="#intro" class="m-history">History</a>
+      <a href="#wellness" class="m-wellness">Wellness &amp; Spa</a>
+      <a href="#dining" class="m-dining">Dining</a>
+      <a href="#moments" class="m-gallery">Gallery</a>
+      <a href="#rooms" class="m-rooms">Rooms &amp; Suites</a>
+      <a href="#contact" class="m-contact">Contact</a>
+      <a href="#top" class="m-home">Home</a>
+      <a href="#about" class="m-about">About</a>
+    </div>
+    <p class="menu-hint">Click on room to navigate to that page</p>
+  </nav>
+
+  <!-- Hero -->
+  <section id="top" class="hero">
+    <img src="https://kirant.webxnepal.com/images/home/hotel-front-view-6.webp" alt="Kirant Hotel at night" class="full-img">
+    <a href="#intro" class="scroll-down">
+      <span class="line"></span>
+      Scroll Down
+    </a>
+  </section>
+
+  <section class="full-photo">
+    <img src="https://kirant.webxnepal.com/images/home/reception-1.webp" alt="Kirant Hotel reception" class="full-img">
+  </section>
+
+  <!-- Introduction -->
+  <section id="intro" class="intro">
+    <p>
+      Nestled in the heart of the mountains, <b>Kirant Hotel</b> is a <b>modern retreat</b>
+      where adventure and luxury exist in perfect harmony. Inspired by <b>the spirit of exploration</b>,
+      the hotel offers a seamless blend of sleek design, breathtaking <b>alpine landscapes</b>,
+      and <b>world-class comfort.</b>
+    </p>
+  </section>
+
+  <!-- Room Slider -->
+  <section id="rooms" class="rooms">
+    <img class="room-img active" src="https://kirant.webxnepal.com/images/room/double-bedroom-3.webp" alt="Double Room">
+    <img class="room-img" src="https://kirant.webxnepal.com/images/room/twin-bedroom-1.webp" alt="Twin Room">
+    <img class="room-img" src="https://kirant.webxnepal.com/images/room/single-bedroom-1.webp" alt="Single Room">
+    <img class="room-img" src="https://kirant.webxnepal.com/images/room/king-queen-bedroom-1.webp" alt="King Queen Room">
+    <img class="room-img" src="https://kirant.webxnepal.com/images/room/double-bedroom-suite-3.webp" alt="Double Bedroom Suite">
+    <img class="room-img" src="https://kirant.webxnepal.com/images/room/double-bedroom-suite-1.webp" alt="Double Bedroom Rooftop Suite">
+
+    <div class="room-card">
+      <h3 id="room-name">Double Room</h3>
+      <div class="room-bottom">
+        <button id="room-prev" class="circle-btn" aria-label="Previous room">&#8249;</button>
+        <button id="room-next" class="circle-btn" aria-label="Next room">&#8250;</button>
+        <div class="dots">
+          <span></span><span></span><span></span><span></span><span></span><span></span>
+        </div>
+        <a href="#" class="btn-outline">Reserve Now</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Legendary Welcome -->
+  <section id="about" class="welcome container">
+    <div class="welcome-text">
+      <h2>A Legendary Welcome<br>Every Time</h2>
+      <p>Welcome to Kirant Hotel, where creativity meets functionality to craft spaces that inspire.
+        With a passion for design and a commitment to excellence, we transform ordinary spaces
+        into extraordinary experiences.</p>
+      <p>From our architectural spaces that honor local craft to our meticulously designed culinary
+        and wellness journeys, we invite you to immerse yourself in a legacy of warmth and
+        unforgettable elegance.</p>
+      <a href="#" class="btn-green">About Us</a>
+    </div>
+    <img src="https://kirant.webxnepal.com/images/home/reception-3.webp" alt="Staff welcoming guests">
+  </section>
+
+  <!-- Stats -->
+  <section class="stats container">
+    <div class="stat">
+      <h3>40 <span>Keys</span></h3>
+      <p>Luxurious Rooms &amp; Private Villas</p>
+    </div>
+    <div class="stat">
+      <h3>10 <span>Acres</span></h3>
+      <p>Pristine Himalayan Foothills Sanctuary</p>
+    </div>
+    <div class="stat">
+      <h3>03 <span>Venues</span></h3>
+      <p>Bespoke Organic Fine Dining Realms</p>
+    </div>
+    <div class="stat">
+      <h3>360° <span>Views</span></h3>
+      <p>Panoramic Himalayan Mountain Vistas</p>
+    </div>
+  </section>
+
+  <!-- Wellness + Dining -->
+  <section id="wellness" class="full-photo">
+    <img src="https://kirant.webxnepal.com/images/wellness/meditation-1.webp" alt="Meditation room" class="full-img">
+  </section>
+
+  <section id="dining" class="dining">
+    <h2 class="big-title">Exquisite<br>Dining</h2>
+    <img src="https://kirant.webxnepal.com/images/dining/dining-1.webp" alt="Exquisite Dining">
+  </section>
+
+  <!-- Video Reels -->
+  <section id="moments" class="moments">
+    <h2>Each moment is different and that makes them unique.</h2>
+
+    <div id="reel-track" class="reel-track">
+      <video src="https://kirant.webxnepal.com/videos/reels/reel-0.mp4" muted loop playsinline preload="metadata"></video>
+      <video src="https://kirant.webxnepal.com/videos/reels/reel-2.mp4" muted loop playsinline preload="metadata"></video>
+      <video src="https://kirant.webxnepal.com/videos/reels/reel-3.mp4" muted loop playsinline preload="metadata"></video>
+      <video src="https://kirant.webxnepal.com/videos/reels/reel-4.mp4" muted loop playsinline preload="metadata"></video>
+      <video src="https://kirant.webxnepal.com/videos/reels/reel-5.mp4" muted loop playsinline preload="metadata"></video>
+      <video src="https://kirant.webxnepal.com/videos/reels/reel-6.mp4" muted loop playsinline preload="metadata"></video>
+    </div>
+
+    <div class="reel-arrows">
+      <button id="reel-prev" class="circle-btn light" aria-label="Previous video">&#8249;</button>
+      <button id="reel-next" class="circle-btn light" aria-label="Next video">&#8250;</button>
+    </div>
+  </section>
+
+  <!-- Reviews -->
+  <section class="reviews">
+    <h2>What Our Guests<br>Are Saying</h2>
+
+    <div class="review-grid container">
+      <img id="review-img" src="https://kirant.webxnepal.com/images/review/reviews-1.webp" alt="Guest photo">
+
+      <div class="review-text">
+        <p id="review-quote"></p>
+        <h4 id="review-name"></h4>
+        <small id="review-date"></small>
+
+        <div id="review-thumbs" class="thumbs">
+          <img src="https://kirant.webxnepal.com/images/review/reviews-1.webp" alt="Aarpana Shrestha">
+          <img src="https://kirant.webxnepal.com/images/review/reviews-2.webp" alt="Rohan Rajbhandari">
+          <img src="https://kirant.webxnepal.com/images/review/reviews-3.webp" alt="Pooja Adhikari">
+          <img src="https://kirant.webxnepal.com/images/review/reviews-4.webp" alt="Siddharth Thapa">
+          <img src="https://kirant.webxnepal.com/images/review/reviews-5.webp" alt="Nisha Chhetri">
+        </div>
+
+        <div class="review-controls">
+          <span id="review-count">01 / 05</span>
+          <div>
+            <button id="review-prev" aria-label="Previous review">&larr;</button>
+            <button id="review-next" aria-label="Next review">&rarr;</button>
+          </div>
+        </div>
+        <div class="progress"><div id="review-bar"></div></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact + Footer -->
+  <footer id="contact" class="footer">
+    <div class="footer-top container">
+      <div>
+        <h2>See how we can help your hotel grow.<br>Get in touch today.</h2>
+        <a href="#" class="btn-outline light">Contact Us &#8599;</a>
+      </div>
+
+      <ul class="footer-links">
+        <li><a href="#top">Home</a></li>
+        <li><a href="#about">About</a></li>
+        <li><a href="#rooms">Rooms &amp; Suites</a></li>
+        <li><a href="#wellness">Wellness &amp; Spa</a></li>
+        <li><a href="#dining">Dining</a></li>
+        <li><a href="#intro">History</a></li>
+        <li><a href="#moments">Gallery</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+
+      <div class="connect">
+        <h4>Connect</h4>
+        <p>Nuwakot, Nepal</p>
+        <p>contact@kirant.com</p>
+        <p>+977 9876543210</p>
+      </div>
+    </div>
+
+    <div class="footer-bottom container">
+      <p>&copy; 2026 <b>Kirant.</b> All rights reserved.</p>
+      <p>Homepage replica made for an internship assessment</p>
+    </div>
+
+    <div class="gold-text">
+      <video src="https://kirant.webxnepal.com/videos/golden.mp4" autoplay muted loop playsinline></video>
+      <h2>KIRANT</h2>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
